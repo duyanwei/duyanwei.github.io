@@ -22,37 +22,46 @@ My current focus is turning real environments into 3D scenes for simulation, and
 
 # Selected Work
 
-<div class="work-grid">
+<div class="work-list">
 
-<div class="work-card">
-<video src="images/work/wareverse.mp4" poster="images/work/wareverse.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Aerial view of a reconstructed warehouse, switching between 3D Gaussian Splatting and the metric mesh"></video>
+<div class="work-item">
+<div class="work-media"><video src="images/work/wareverse.mp4" poster="images/work/wareverse.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Aerial view of a reconstructed warehouse, switching between 3D Gaussian Splatting and the metric mesh"></video></div>
+<div class="work-text">
 <h3>WareVerse</h3>
-<p class="work-meta">Real-to-sim · Under review</p>
-<p>Digital twins of real warehouses for humanoid robots. I developed the scene-level reconstruction, which uses LiDAR-anchored bundle adjustment and 3D Gaussian Splatting to build photorealistic, metric scenes.</p>
+<p class="work-meta">2026 · Under review</p>
+<p>Digital twins of real warehouses for humanoid robots. LiDAR-anchored bundle adjustment and 3D Gaussian Splatting turn handheld scans into photorealistic, metric scenes for simulation.</p>
+<p><strong>Contribution:</strong> scene-level reconstruction and data collection.</p>
 <p class="work-links"><a href="https://lunarlab-gatech.github.io/WareVerse/">Project page</a></p>
 </div>
+</div>
 
-<div class="work-card">
-<video src="images/work/taskslam_bench.mp4" poster="images/work/taskslam_bench.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Overhead view of a robot returning to the same two waypoints over several rounds"></video>
+<div class="work-item">
+<div class="work-media"><video src="images/work/good_weights.mp4" poster="images/work/good_weights.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Robot camera view with tracked features next to the visual map being built"></video></div>
+<div class="work-text">
+<h3>Good Weights</h3>
+<p class="work-meta">ICRA 2026</p>
+<p>Visual SLAM that leans more on wheel odometry and IMU when visual tracking weakens. On eight real-robot sequences, it was the only method to reach full completeness against six baselines.</p>
+<p class="work-links"><a href="https://arxiv.org/abs/2509.22910">Paper</a></p>
+</div>
+</div>
+
+<div class="work-item">
+<div class="work-media"><video src="images/work/taskslam_bench.mp4" poster="images/work/taskslam_bench.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Overhead view of a robot returning to the same two waypoints over several rounds"></video></div>
+<div class="work-text">
 <h3>TaskSLAM-Bench</h3>
 <p class="work-meta">IROS 2025</p>
 <p>A benchmark that scores SLAM by how precisely a robot returns to the same places and whether it finishes the route. It shows that passive stereo SLAM precision may match 2D LiDAR SLAM indoors.</p>
 <p class="work-links"><a href="https://arxiv.org/abs/2409.16573">Paper</a> <a href="https://github.com/ivalab/task_driven_slam_benchmarking">Code</a></p>
 </div>
-
-<div class="work-card">
-<video src="images/work/vio.mp4" poster="images/work/vio.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Highway camera view next to the estimated vehicle path and 3D points"></video>
-<h3>Monocular Visual-Inertial Odometry</h3>
-<p class="work-meta">HoloMatic · Autonomous driving</p>
-<p>Real-time vehicle motion from one camera and an IMU, with wheel-speed and optional GPS factors in iSAM2. Camera–IMU extrinsics are calibrated continuously while driving.</p>
 </div>
 
-<div class="work-card">
-<video src="images/work/good_weights.mp4" poster="images/work/good_weights.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Robot camera view with tracked features next to the visual map being built"></video>
-<h3>Good Weights</h3>
-<p class="work-meta">ICRA 2026</p>
-<p>Visual SLAM that leans more on wheel odometry and IMU when visual tracking weakens. On eight real-robot sequences, it was the only method to reach full completeness against six baselines.</p>
-<p class="work-links"><a href="https://arxiv.org/abs/2509.22910">Paper</a></p>
+<div class="work-item">
+<div class="work-media"><video src="images/work/vio.mp4" poster="images/work/vio.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Highway camera view next to the estimated vehicle path and 3D points"></video></div>
+<div class="work-text">
+<h3>Monocular Visual-Inertial Odometry</h3>
+<p class="work-meta">HoloMatic, 2017 – 2021</p>
+<p>Real-time vehicle motion for autonomous driving from one camera and an IMU, with wheel-speed and optional GPS factors in iSAM2. Camera–IMU extrinsics are calibrated continuously while driving.</p>
+</div>
 </div>
 
 </div>
@@ -110,6 +119,6 @@ One more paper is under review.
 
 <script>
 if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  document.querySelectorAll('.work-card video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+  document.querySelectorAll('.work-media video').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
 }
 </script>
