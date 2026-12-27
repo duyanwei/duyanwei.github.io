@@ -27,7 +27,7 @@ My current focus is turning real environments into 3D scenes for simulation, and
 <div class="work-card">
 <video src="images/work/taskslam_bench.mp4" poster="images/work/taskslam_bench.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Overhead view of a robot returning to the same two waypoints over several rounds"></video>
 <h3>TaskSLAM-Bench</h3>
-<p class="work-meta">IROS 2025 · Open source</p>
+<p class="work-meta">IROS 2025</p>
 <p>A benchmark that scores SLAM by how precisely a robot returns to the same places and whether it finishes the route. It shows that passive stereo SLAM precision may match 2D LiDAR SLAM indoors.</p>
 <p class="work-links"><a href="https://arxiv.org/abs/2409.16573">Paper</a> <a href="https://github.com/ivalab/task_driven_slam_benchmarking">Code</a></p>
 </div>
