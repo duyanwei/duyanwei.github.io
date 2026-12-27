@@ -57,6 +57,16 @@ My current focus is turning real environments into 3D scenes for simulation and 
 </div>
 
 <div class="work-item">
+<div class="work-media"><video src="images/work/good_graph.mp4" poster="images/work/good_graph.jpg" autoplay loop muted playsinline preload="metadata" aria-label="3D map of the corridors built from the estimated robot poses, with the robot camera view inset in the corner, ending with the full route"></video></div>
+<div class="work-text">
+<h3>Good Graph</h3>
+<p class="work-meta">Manuscript in preparation</p>
+<p>Budget-aware bundle adjustment for visual SLAM. It selects a smaller optimization problem that stays well conditioned, improving pose accuracy and tracking robustness when computation is limited.</p>
+<p><strong>Contribution:</strong> reimplementation of the algorithm, all experiments, closed-loop robot testing, and manuscript writing.</p>
+</div>
+</div>
+
+<div class="work-item">
 <div class="work-media"><video src="images/work/vio.mp4" poster="images/work/vio.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Highway camera view next to the estimated vehicle path and 3D points"></video></div>
 <div class="work-text">
 <h3>Monocular Visual-Inertial Odometry</h3>
