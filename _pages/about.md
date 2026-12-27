@@ -25,6 +25,14 @@ My current focus is turning real environments into 3D scenes for simulation, and
 <div class="work-grid">
 
 <div class="work-card">
+<video src="images/work/wareverse.mp4" poster="images/work/wareverse.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Aerial view of a reconstructed warehouse, switching between 3D Gaussian Splatting and the metric mesh"></video>
+<h3>WareVerse</h3>
+<p class="work-meta">Real-to-sim · Under review</p>
+<p>Digital twins of real warehouses for humanoid robots. I developed the scene-level reconstruction, which uses LiDAR-anchored bundle adjustment and 3D Gaussian Splatting to build photorealistic, metric scenes.</p>
+<p class="work-links"><a href="https://lunarlab-gatech.github.io/WareVerse/">Project page</a></p>
+</div>
+
+<div class="work-card">
 <video src="images/work/taskslam_bench.mp4" poster="images/work/taskslam_bench.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Overhead view of a robot returning to the same two waypoints over several rounds"></video>
 <h3>TaskSLAM-Bench</h3>
 <p class="work-meta">IROS 2025</p>
@@ -45,13 +53,6 @@ My current focus is turning real environments into 3D scenes for simulation, and
 <p class="work-meta">ICRA 2026</p>
 <p>Visual SLAM that leans more on wheel odometry and IMU when visual tracking weakens. On eight real-robot sequences, it was the only method to reach full completeness against six baselines.</p>
 <p class="work-links"><a href="https://arxiv.org/abs/2509.22910">Paper</a></p>
-</div>
-
-<div class="work-card">
-<img src="images/work/robot_platform.jpg" alt="Custom TurtleBot with stereo and RGB-D cameras and LiDAR">
-<h3>Custom Robot Platforms</h3>
-<p class="work-meta">Georgia Tech · Hardware and calibration</p>
-<p>TurtleBot-based robots that I designed, built, and calibrated with LiDAR, stereo, RGB-D, and monocular cameras. They are the test platforms for my closed-loop SLAM experiments.</p>
 </div>
 
 </div>
@@ -80,13 +81,14 @@ My current focus is turning real environments into 3D scenes for simulation, and
 # Publications
 
 <ul class="pubs">
+<li>L. Zhao, <strong>Y. Du</strong>*, A. Li*, Y. Zhang, P. Vela, J. Hays, L. Gan. WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids. <em>Under review</em>. <a href="https://lunarlab-gatech.github.io/WareVerse/">Project page</a> (*Equal contribution)</li>
 <li><strong>Y. Du</strong>, J.-C. Peng, P. A. Vela. Good Weights: Proactive, Adaptive Dead Reckoning Fusion for Continuous and Robust Visual SLAM. <em>ICRA 2026</em>. <a href="https://arxiv.org/abs/2509.22910">Paper</a></li>
 <li><strong>Y. Du</strong>, S. Feng, C. G. Cort, P. A. Vela. Task-Driven SLAM Benchmarking for Robot Navigation. <em>IROS 2025</em>. <a href="https://arxiv.org/abs/2409.16573">Paper</a> <a href="https://github.com/ivalab/task_driven_slam_benchmarking">Code</a></li>
 <li>N. Bezzo, J. Weimer, <strong>Y. Du</strong>, O. Sokolsky, S. H. Son, I. Lee. A Stochastic Approach for Attack Resilient UAV Motion Planning. <em>ACC 2016</em>. <a href="https://ieeexplore.ieee.org/abstract/document/7525108">Paper</a></li>
 <li>N. Bezzo, <strong>Y. Du</strong>, O. Sokolsky, I. Lee. A Markovian Approach for Attack Resilient Control of Mobile Robotic Systems. <em>RSN Workshop 2015</em>.</li>
 </ul>
 
-Two more papers are under review.
+One more paper is under review.
 
 # Education
 
