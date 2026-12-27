@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yanwei Du"
-description              : "Robotics Researcher"
+description              : "Visual SLAM and 3D Reconstruction"
 repository               : "duyanwei/duyanwei.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yanwei Du"
   avatar           : "images/profile.jpg"
-  bio              : "PhD in Robotics"
+  bio              : "PhD Candidate, Georgia Tech"
   location         : "Atlanta, Georgia"
   employer         :
   pubmed           : 
@@ -37,7 +37,7 @@ author:
   flickr           :
   facebook         :
   foursquare       :
-  github           : # e.g., "github username"
+  github           : "duyanwei" # e.g., "github username"
   google_plus      :
   keybase          :
   instagram        :
