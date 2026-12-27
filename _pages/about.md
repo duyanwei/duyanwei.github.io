@@ -46,7 +46,8 @@ My current focus is turning real environments into 3D scenes for simulation and 
 </div>
 
 <div class="work-item">
-<div class="work-media"><video src="images/work/taskslam_bench.mp4" poster="images/work/taskslam_bench.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Overhead view of a robot returning to the same two waypoints over several rounds"></video></div>
+<div class="work-media work-media--full"><video src="images/work/taskslam_bench.mp4" poster="images/work/taskslam_bench.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Overhead view of a robot returning to the same two waypoints over several rounds, with the onboard image captured at each arrival shown below"></video>
+<p class="work-caption">Bottom rows: the robot's onboard view at each waypoint, one image per round.</p></div>
 <div class="work-text">
 <h3>TaskSLAM-Bench</h3>
 <p class="work-meta"><span class="venue">IROS 2025</span></p>

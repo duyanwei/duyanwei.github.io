@@ -91,6 +91,16 @@
     background: #eee;
 }
 
+.work-media--full video {
+    aspect-ratio: auto;
+}
+
+.work-caption {
+    margin: .4em 0 0;
+    color: #5a6570;
+    font-size: .85em;
+}
+
 .work-text {
     h3 {
         margin: 0;
