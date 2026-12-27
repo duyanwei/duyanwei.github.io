@@ -14,7 +14,7 @@ redirect_from:
 
 I work on **visual SLAM and 3D reconstruction** for robots and autonomous vehicles. I am a PhD candidate in Robotics at Georgia Tech. Before the PhD, I spent over six years in industry, building production C++ mapping and localization software for autonomous driving.
 
-My current focus is turning real environments into 3D scenes for simulation, and testing SLAM by how reliably robots complete their tasks.
+My current focus is turning real environments into 3D scenes for simulation and evaluating SLAM by how reliably robots complete their tasks.
 
 </div>
 
@@ -40,7 +40,7 @@ My current focus is turning real environments into 3D scenes for simulation, and
 <div class="work-text">
 <h3>Good Weights</h3>
 <p class="work-meta"><span class="venue">ICRA 2026</span></p>
-<p>Visual SLAM that leans more on wheel odometry and IMU when visual tracking weakens. On eight real-robot sequences, it was the only method to reach full completeness against six baselines.</p>
+<p>Visual SLAM that relies more on wheel odometry and IMU data when visual tracking weakens. Compared with six baselines on eight real-robot sequences, it was the only method to reach full completeness.</p>
 <p class="work-links"><a href="https://arxiv.org/abs/2509.22910">Paper</a></p>
 </div>
 </div>
@@ -50,7 +50,7 @@ My current focus is turning real environments into 3D scenes for simulation, and
 <div class="work-text">
 <h3>TaskSLAM-Bench</h3>
 <p class="work-meta"><span class="venue">IROS 2025</span></p>
-<p>A benchmark that scores SLAM by how precisely a robot returns to the same places and whether it finishes the route. It shows that passive stereo SLAM precision may match 2D LiDAR SLAM indoors.</p>
+<p>A benchmark that scores SLAM by how precisely a robot returns to the same places and whether it finishes the route. The results show that the precision of passive stereo SLAM may match that of 2D LiDAR SLAM indoors.</p>
 <p class="work-links"><a href="https://arxiv.org/abs/2409.16573">Paper</a> <a href="https://github.com/ivalab/task_driven_slam_benchmarking">Code</a></p>
 </div>
 </div>
@@ -60,7 +60,7 @@ My current focus is turning real environments into 3D scenes for simulation, and
 <div class="work-text">
 <h3>Monocular Visual-Inertial Odometry</h3>
 <p class="work-meta">HoloMatic, 2017 – 2021</p>
-<p>Real-time vehicle motion for autonomous driving from one camera and an IMU, with wheel-speed and optional GPS factors in iSAM2. Camera–IMU extrinsics are calibrated continuously while driving.</p>
+<p>Real-time vehicle motion estimation for autonomous driving using one camera and an IMU, with wheel-speed and optional GPS factors in iSAM2. Camera–IMU extrinsics are calibrated continuously while driving.</p>
 </div>
 </div>
 
@@ -74,10 +74,10 @@ My current focus is turning real environments into 3D scenes for simulation, and
 <p>LiDAR mapping, place recognition, and real-time localization on embedded hardware for mobile robots in manufacturing.</p></div></div>
 
 <div class="job"><div class="job-date">2017 – 2021</div><div><strong>HoloMatic Technology</strong>, Senior Research Engineer, Mapping and Localization Team Lead
-<p>Led production C++ mapping and localization software for Autonomous Valet Parking and Highway Pilot, validated on test vehicles.</p></div></div>
+<p>Led development of production C++ mapping and localization software for Autonomous Valet Parking and Highway Pilot, validated on test vehicles.</p></div></div>
 
 <div class="job"><div class="job-date">2016 – 2017</div><div><strong>LeEco, Autonomous Driving Group</strong>, Software Engineer
-<p>Camera calibration, stereo visual odometry, and the production geometric vision library.</p></div></div>
+<p>Camera calibration, stereo visual odometry, and maintenance of the production geometric vision library.</p></div></div>
 
 <div class="job"><div class="job-date">2015 – 2016</div><div><strong>Baidu, Institute of Deep Learning</strong>, Senior Research Engineer
 <p>Unified calibration of cameras, LiDAR, and IMUs for aerial and ground autonomy projects.</p></div></div>
@@ -90,7 +90,7 @@ My current focus is turning real environments into 3D scenes for simulation, and
 # Publications
 
 <ul class="pubs">
-<li>L. Zhao, <strong>Y. Du</strong>*, A. Li*, Y. Zhang, P. Vela, J. Hays, L. Gan. WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids. <em>Under review</em>. <a href="https://lunarlab-gatech.github.io/WareVerse/">Project page</a> (*Equal contribution)</li>
+<li>L. Zhao, <strong>Y. Du</strong>*, A. Li*, Y. Zhang, P. A. Vela, J. Hays, L. Gan. WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids. <em>Under review</em>. <a href="https://lunarlab-gatech.github.io/WareVerse/">Project page</a> (*Equal contribution)</li>
 <li><strong>Y. Du</strong>, J.-C. Peng, P. A. Vela. Good Weights: Proactive, Adaptive Dead Reckoning Fusion for Continuous and Robust Visual SLAM. <span class="venue">ICRA 2026</span>. <a href="https://arxiv.org/abs/2509.22910">Paper</a></li>
 <li><strong>Y. Du</strong>, S. Feng, C. G. Cort, P. A. Vela. Task-Driven SLAM Benchmarking for Robot Navigation. <span class="venue">IROS 2025</span>. <a href="https://arxiv.org/abs/2409.16573">Paper</a> <a href="https://github.com/ivalab/task_driven_slam_benchmarking">Code</a></li>
 <li>N. Bezzo, J. Weimer, <strong>Y. Du</strong>, O. Sokolsky, S. H. Son, I. Lee. A Stochastic Approach for Attack Resilient UAV Motion Planning. <span class="venue">ACC 2016</span>. <a href="https://ieeexplore.ieee.org/abstract/document/7525108">Paper</a></li>
