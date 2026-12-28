@@ -102,22 +102,31 @@ My current focus is turning real environments into 3D scenes for simulation and 
 # Publications
 
 <ul class="pubs">
-<li>L. Zhao, <strong>Y. Du</strong>*, A. Li*, Y. Zhang, P. A. Vela, J. Hays, L. Gan. WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids. <em>Under review</em>. <a href="https://lunarlab-gatech.github.io/WareVerse/">Project page</a> (*Equal contribution)</li>
-<li><strong>Y. Du</strong>, J.-C. Peng, P. A. Vela. Good Weights: Proactive, Adaptive Dead Reckoning Fusion for Continuous and Robust Visual SLAM. <span class="venue">ICRA 2026</span>. <a href="https://arxiv.org/abs/2509.22910">Paper</a></li>
-<li><strong>Y. Du</strong>, S. Feng, C. G. Cort, P. A. Vela. Task-Driven SLAM Benchmarking for Robot Navigation. <span class="venue">IROS 2025</span>. <a href="https://arxiv.org/abs/2409.16573">Paper</a> <a href="https://github.com/ivalab/task_driven_slam_benchmarking">Code</a></li>
-<li>N. Bezzo, J. Weimer, <strong>Y. Du</strong>, O. Sokolsky, S. H. Son, I. Lee. A Stochastic Approach for Attack Resilient UAV Motion Planning. <span class="venue">ACC 2016</span>. <a href="https://ieeexplore.ieee.org/abstract/document/7525108">Paper</a></li>
-<li>N. Bezzo, <strong>Y. Du</strong>, O. Sokolsky, I. Lee. A Markovian Approach for Attack Resilient Control of Mobile Robotic Systems. <span class="venue">RSN Workshop 2015</span>.</li>
+<li><div class="pub-venue">Under review</div><div><span class="pub-title">WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids</span>
+<p>L. Zhao, <strong>Y. Du</strong>*, A. Li*, Y. Zhang, P. A. Vela, J. Hays, L. Gan (*Equal contribution)</p>
+<p class="pub-links"><a href="https://lunarlab-gatech.github.io/WareVerse/">Project page</a></p></div></li>
+<li><div class="pub-venue"><span class="venue">ICRA 2026</span></div><div><span class="pub-title">Good Weights: Proactive, Adaptive Dead Reckoning Fusion for Continuous and Robust Visual SLAM</span>
+<p><strong>Y. Du</strong>, J.-C. Peng, P. A. Vela</p>
+<p class="pub-links"><a href="https://arxiv.org/abs/2509.22910">Paper</a></p></div></li>
+<li><div class="pub-venue"><span class="venue">IROS 2025</span></div><div><span class="pub-title">Task-Driven SLAM Benchmarking for Robot Navigation</span>
+<p><strong>Y. Du</strong>, S. Feng, C. G. Cort, P. A. Vela</p>
+<p class="pub-links"><a href="https://arxiv.org/abs/2409.16573">Paper</a> <a href="https://github.com/ivalab/task_driven_slam_benchmarking">Code</a></p></div></li>
+<li><div class="pub-venue"><span class="venue">ACC 2016</span></div><div><span class="pub-title">A Stochastic Approach for Attack Resilient UAV Motion Planning</span>
+<p>N. Bezzo, J. Weimer, <strong>Y. Du</strong>, O. Sokolsky, S. H. Son, I. Lee</p>
+<p class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/7525108">Paper</a></p></div></li>
+<li><div class="pub-venue"><span class="venue">RSN Workshop 2015</span></div><div><span class="pub-title">A Markovian Approach for Attack Resilient Control of Mobile Robotic Systems</span>
+<p>N. Bezzo, <strong>Y. Du</strong>, O. Sokolsky, I. Lee</p></div></li>
 </ul>
 
 One more paper is under review.
 
 # Education
 
-<ul class="plain">
-<li><strong>Georgia Institute of Technology</strong>, PhD in Robotics, 2022 – 2027 (expected)</li>
-<li><strong>University of Pennsylvania</strong>, MS in Robotics, 2012 – 2014</li>
-<li><strong>Northeastern University, China</strong>, BS in Mechanical Engineering, 2008 – 2012</li>
-</ul>
+<div class="job"><div class="job-date">2022 – 2027</div><div><strong>Georgia Institute of Technology</strong>, PhD in Robotics (expected)</div></div>
+
+<div class="job"><div class="job-date">2012 – 2014</div><div><strong>University of Pennsylvania</strong>, MS in Robotics</div></div>
+
+<div class="job"><div class="job-date">2008 – 2012</div><div><strong>Northeastern University, China</strong>, BS in Mechanical Engineering</div></div>
 
 # Skills and Service
 

@@ -40,28 +40,48 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 
+/* Palette: navy for tags and headings, blue only for links, gold only for rules */
+$ink   : #14202b;
+$muted : #5c6773;
+$navy  : #003057;
+$gold  : #b3a369;
+$rule  : #e3e7eb;
+$tint  : #f4f6f8;
+$side  : 10.5em; // shared left column of Experience, Publications, and Education
+
 /* Header and Navigation Bar */
 #site-nav {
-  background-color: #f0f5f5; /* Dark gray for the header */
-  color: black;
-  padding: 10px 20px;
-  position: sticky; /* Keeps the header fixed at the top */
-  top: 0;
-  z-index: 1000;
-  font-size: 1.0em; /* Adjust the size of the header title */
-//   font-family: 'Georgia', serif; /* Use a serif font for elegance */
-  font-weight: bold; /* Make it bold */
+  padding: 10px 8px;
+  font-weight: 600;
+
+  > button {
+    top: 50%;
+    height: 40px;
+    padding: 0 10px;
+    transform: translateY(-50%);
+    border-radius: 4px;
+    background: $navy;
+  }
 }
 
 .intro {
     font-size: 1.1em;
     line-height: 1.6;
+
+    strong {
+        color: $ink;
+    }
 }
 
-.availability {
-    padding: .7em 1em;
-    border-left: 3px solid #00369f;
-    background: #f0f5f5;
+.page__content .availability {
+    margin: 1.25em 0 0;
+    padding: .8em 1.1em;
+    border-left: 4px solid $gold;
+    background: $tint;
+
+    strong {
+        color: $navy;
+    }
 }
 
 .work-item {
@@ -70,14 +90,18 @@
     gap: 1em;
     padding: 1.75em 0;
 
+    &:first-child {
+        padding-top: .5em;
+    }
+
     & + .work-item {
-        border-top: 1px solid #e8e8e8;
+        border-top: 1px solid $rule;
     }
 
     @include breakpoint($medium) {
-        grid-template-columns: 46% 1fr;
-        gap: 2.25em;
-        align-items: center;
+        grid-template-columns: 48% 1fr;
+        gap: 2em;
+        align-items: start;
     }
 }
 
@@ -86,8 +110,8 @@
     width: 100%;
     aspect-ratio: 2 / 1;
     object-fit: cover;
-    border: 1px solid #dde3e6;
-    border-radius: 4px;
+    border: 1px solid $rule;
+    border-radius: 6px;
     background: #eee;
 }
 
@@ -96,15 +120,16 @@
 }
 
 .work-caption {
-    margin: .4em 0 0;
-    color: #5a6570;
+    margin: .5em 0 0;
+    color: $muted;
     font-size: .85em;
 }
 
 .work-text {
     h3 {
         margin: 0;
-        font-size: 1.2em;
+        color: $ink;
+        font-size: 1.25em;
     }
 
     p {
@@ -112,56 +137,103 @@
     }
 
     .work-meta {
-        margin-top: .15em;
-        color: #5a6570;
+        margin-top: .35em;
+        color: $muted;
         font-size: .9em;
+    }
+
+    strong {
+        color: $ink;
     }
 }
 
 .venue {
-    color: #00369f;
-    font-weight: 700;
+    display: inline-block;
+    padding: .15em .6em;
+    border-radius: 4px;
+    background: $navy;
+    color: #fff;
+    font-size: .85rem;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: nowrap;
 }
 
-.work-links a {
+.work-links a,
+.pub-links a {
     margin-right: 1em;
     font-weight: 600;
 }
 
-.job {
+.job,
+.pubs li {
     display: grid;
     grid-template-columns: 1fr;
-    margin-bottom: 1em;
+    margin-bottom: 1.1em;
 
     @include breakpoint($medium) {
-        grid-template-columns: 7em 1fr;
-    }
-
-    .job-date {
-        color: #5a6570;
+        grid-template-columns: $side 1fr;
     }
 
     p {
         margin: .15em 0 0;
     }
+
+    strong {
+        color: $ink;
+    }
+}
+
+.job-date,
+.pub-venue {
+    margin-bottom: .2em;
+    color: $muted;
+}
+
+.pub-title {
+    color: $ink;
+    font-weight: 600;
 }
 
 .pubs, .plain {
     padding-left: 0;
     list-style: none;
+}
 
-    li {
-        margin-bottom: .6em;
+.plain li {
+    margin-bottom: .6em;
+
+    strong {
+        color: $ink;
     }
 }
 
-/* Section separation so the single long page reads as distinct blocks */
-.page__content {
-    h1 {
-        margin-top: 2.5rem;
-        padding-top: 1.75rem;
-        border-top: 1px solid #e8e8e8;
+/* Section headings: one short gold rule instead of two full-width lines */
+.page__content h1 {
+    margin: 2.75rem 0 1.25rem;
+    padding: 0;
+    border: 0;
+    color: $navy;
+    font-size: 1.6em;
+
+    &:after {
+        content: '';
+        display: block;
+        width: 2.25rem;
+        height: 3px;
+        margin-top: .4rem;
+        background: $gold;
     }
+}
+
+.author__name {
+    color: $ink;
+}
+
+.author__urls .fab,
+.author__urls .fas,
+.author__urls .fa {
+    color: $navy;
 }
 
 $scroll_offset : 2em;
@@ -176,8 +248,7 @@ h1:before, .anchor:before {
 
 /* Footer Styling */
 #footer {
-  background-color: #f0f5f5; /* Dark background for contrast */
-  color: black;
+  color: $muted;
   text-align: center;
   padding: 10px 20px;
   font-size: 0.9em;
