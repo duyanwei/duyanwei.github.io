@@ -36,6 +36,16 @@ I work on localization that robots can rely on to finish their tasks, and I test
 </div>
 
 <div class="work-item">
+<div class="work-media work-media--full"><video src="images/work/indoor.mp4" poster="images/work/indoor.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Camera view next to the reconstructed mesh from the same viewpoint, above a top view of the whole reconstructed floor with the walked path drawn in red"></video>
+<p class="work-caption">One building floor reconstructed from 360° panoramas. Red line: walked path. Video sped up.</p></div>
+<div class="work-text">
+<h3>Indoor 3D Reconstruction from 360° Panoramas</h3>
+<p class="work-meta">2026</p>
+<p>Reconstruction of whole building floors from a 360° camera carried on a backpack. COLMAP estimates the camera poses, Depth Any Panoramas predicts depth, and TSDF fusion builds the mesh. Metric scale comes from a customized stereo-inertial SLAM system. Five floors have been reconstructed, the largest from 1,871 panoramas along a walk of about 400 m.</p>
+</div>
+</div>
+
+<div class="work-item">
 <div class="work-media"><video src="images/work/good_weights.mp4" poster="images/work/good_weights.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Robot camera view next to the estimated routes, the visual tracking quality, and the weight on robot odometry. Vision-only tracking is lost at a blank wall, and Good Weights finishes the route"></video>
 <p class="work-caption">Facing a blank wall, vision-only SLAM loses tracking, while Good Weights finishes the route. Dashed line: ground truth. CID-SIMS dataset, video sped up.</p></div>
 <div class="work-text">
