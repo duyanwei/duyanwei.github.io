@@ -116,7 +116,8 @@ I work on localization that robots can rely on to finish their tasks, and I test
 <p>N. Bezzo, J. Weimer, <strong>Y. Du</strong>, O. Sokolsky, S. H. Son, I. Lee</p>
 <p class="pub-links"><a href="https://ieeexplore.ieee.org/abstract/document/7525108">Paper</a></p></div></li>
 <li><div class="pub-venue"><span class="venue">RSN Workshop 2015</span></div><div><span class="pub-title">A Markovian Approach for Attack Resilient Control of Mobile Robotic Systems</span>
-<p>N. Bezzo, <strong>Y. Du</strong>, O. Sokolsky, I. Lee</p></div></li>
+<p>N. Bezzo, <strong>Y. Du</strong>, O. Sokolsky, I. Lee</p>
+<p class="pub-links"><a href="https://cse.buffalo.edu/faculty/kdantu/rsn15/papers/nicola.pdf">Paper</a></p></div></li>
 </ul>
 
 One more paper is under review.
