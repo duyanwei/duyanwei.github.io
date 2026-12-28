@@ -14,11 +14,11 @@ redirect_from:
 
 I am a robotics researcher and engineer working on **visual SLAM and 3D reconstruction**. I spent over six years in industry, where I led a mapping and localization team building production C++ software for autonomous driving. I am now a PhD candidate in Robotics at Georgia Tech.
 
-I work on localization that robots can rely on to finish their tasks, and I test it on real robots. My SLAM work targets the live pose, estimated for every camera frame, because that is the pose the robot acts on. I also reconstruct real environments in 3D to support real2sim2real and world models for robots.
+I work on localization that robots can rely on to finish their tasks, and I test it on real robots. My SLAM work targets the online pose that the robot acts on, estimated for every camera frame. I also reconstruct real environments in 3D to support real2sim2real and world models for robots.
 
 </div>
 
-<p class="availability"><strong>Seeking Summer 2027 internships</strong> in 3D perception, real-to-sim, and SLAM. Graduating December 2027. <a href="mailto:{{ site.author.email }}">Get in touch</a></p>
+<p class="availability"><strong>Seeking Summer 2027 internships and full-time positions</strong> in 3D perception, real2sim2real, and SLAM. Graduating December 2027. <a href="mailto:{{ site.author.email }}">Get in touch</a></p>
 
 # Selected Work
 
@@ -29,19 +29,19 @@ I work on localization that robots can rely on to finish their tasks, and I test
 <div class="work-text">
 <h3>WareVerse</h3>
 <p class="work-meta">2026 · Under review</p>
-<p>Digital twins of real warehouses for humanoid robots. LiDAR-anchored bundle adjustment and 3D Gaussian Splatting turn handheld scans into photorealistic, metric scenes for simulation.</p>
+<p>Digital twins of real warehouses for humanoid robots. LiDAR-anchored bundle adjustment and 3D Gaussian Splatting turn LiDAR and camera data into photorealistic, metric scenes for real2sim2real and world model training.</p>
 <p><strong>Contribution:</strong> scene-level reconstruction and data collection.</p>
 <p class="work-links"><a href="https://lunarlab-gatech.github.io/WareVerse/">Project page</a></p>
 </div>
 </div>
 
 <div class="work-item">
-<div class="work-media"><video src="images/work/good_weights.mp4" poster="images/work/good_weights.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Robot camera view next to the estimated routes, the visual tracking quality, and the weight on wheel and IMU data. Vision-only tracking is lost at a blank wall, and Good Weights finishes the route"></video>
-<p class="work-caption">Facing a blank wall, vision-only SLAM loses tracking, while Good Weights finishes the route. Dashed line: ground truth. CID-SIMS dataset, sped up.</p></div>
+<div class="work-media"><video src="images/work/good_weights.mp4" poster="images/work/good_weights.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Robot camera view next to the estimated routes, the visual tracking quality, and the weight on robot odometry. Vision-only tracking is lost at a blank wall, and Good Weights finishes the route"></video>
+<p class="work-caption">Facing a blank wall, vision-only SLAM loses tracking, while Good Weights finishes the route. Dashed line: ground truth. CID-SIMS dataset, video sped up.</p></div>
 <div class="work-text">
 <h3>Good Weights</h3>
 <p class="work-meta"><span class="venue">ICRA 2026</span></p>
-<p>Visual SLAM that relies more on wheel odometry and IMU data when visual tracking weakens. Compared with six baselines on eight real-robot sequences, it was the only method to reach full completeness.</p>
+<p>Visual SLAM that relies more on robot odometry when visual tracking weakens. Compared with six baselines on eight real-robot sequences, Good Weights was the only method to reach full completeness.</p>
 <p class="work-links"><a href="https://arxiv.org/abs/2509.22910">Paper</a></p>
 </div>
 </div>
@@ -52,18 +52,18 @@ I work on localization that robots can rely on to finish their tasks, and I test
 <div class="work-text">
 <h3>TaskSLAM-Bench</h3>
 <p class="work-meta"><span class="venue">IROS 2025</span></p>
-<p>A benchmark that scores SLAM by how precisely a robot returns to the same places and whether it finishes the route. The results show that the precision of passive stereo SLAM may match that of 2D LiDAR SLAM indoors.</p>
+<p>A benchmark that scores SLAM by how precisely a robot returns to the same places and whether the robot finishes the route. The results show that passive stereo SLAM can match the precision of 2D LiDAR SLAM indoors.</p>
 <p class="work-links"><a href="https://arxiv.org/abs/2409.16573">Paper</a> <a href="https://github.com/ivalab/task_driven_slam_benchmarking">Code</a></p>
 </div>
 </div>
 
 <div class="work-item">
-<div class="work-media"><video src="images/work/good_graph.mp4" poster="images/work/good_graph.jpg" autoplay loop muted playsinline preload="metadata" aria-label="3D map of the corridors built from the estimated robot poses, with the robot camera view inset in the corner, ending with the full route"></video>
-<p class="work-caption">3D map stitched from the poses estimated live during the run (sped up).</p></div>
+<div class="work-media"><video src="images/work/good_graph.mp4" poster="images/work/good_graph.jpg" autoplay loop muted playsinline preload="metadata" aria-label="3D map of the corridors built from the online robot poses, with the robot camera view inset in the corner, ending with the full route"></video>
+<p class="work-caption">3D map stitched from the online poses estimated during the run. Video sped up.</p></div>
 <div class="work-text">
 <h3>Good Graph</h3>
 <p class="work-meta">Manuscript in preparation</p>
-<p>Budget-aware bundle adjustment for visual SLAM. It selects a smaller optimization problem that stays well conditioned, improving pose accuracy and tracking robustness when computation is limited.</p>
+<p>Budget-aware bundle adjustment for visual SLAM. Good Graph selects a smaller optimization problem that stays well conditioned, improving pose accuracy and tracking robustness when computation is limited.</p>
 <p><strong>Contribution:</strong> reimplementation of the algorithm, all experiments, closed-loop robot testing, and manuscript writing.</p>
 </div>
 </div>
@@ -123,7 +123,7 @@ One more paper is under review.
 
 # Education
 
-<div class="job"><div class="job-date">2022 – 2027</div><div><strong>Georgia Institute of Technology</strong>, PhD in Robotics (expected)</div></div>
+<div class="job"><div class="job-date">2022 – 2027</div><div><strong>Georgia Institute of Technology</strong>, PhD in Robotics (expected December 2027)</div></div>
 
 <div class="job"><div class="job-date">2012 – 2014</div><div><strong>University of Pennsylvania</strong>, MS in Robotics</div></div>
 
