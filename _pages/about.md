@@ -14,7 +14,7 @@ redirect_from:
 
 I work on **visual SLAM and 3D reconstruction** for robots and autonomous vehicles. I am a PhD candidate in Robotics at Georgia Tech. Before the PhD, I spent over six years in industry, building production C++ mapping and localization software for autonomous driving.
 
-My current focus is turning real environments into 3D scenes for simulation and evaluating SLAM by how reliably robots complete their tasks.
+My current focus is turning real environments into 3D scenes for simulation and evaluating SLAM by how reliably robots complete their tasks. My SLAM work targets the live pose, estimated for every camera frame as the robot moves, because that is the pose the robot acts on.
 
 </div>
 
@@ -57,7 +57,8 @@ My current focus is turning real environments into 3D scenes for simulation and 
 </div>
 
 <div class="work-item">
-<div class="work-media"><video src="images/work/good_graph.mp4" poster="images/work/good_graph.jpg" autoplay loop muted playsinline preload="metadata" aria-label="3D map of the corridors built from the estimated robot poses, with the robot camera view inset in the corner, ending with the full route"></video></div>
+<div class="work-media"><video src="images/work/good_graph.mp4" poster="images/work/good_graph.jpg" autoplay loop muted playsinline preload="metadata" aria-label="3D map of the corridors built from the estimated robot poses, with the robot camera view inset in the corner, ending with the full route"></video>
+<p class="work-caption">The 3D map is stitched from the poses estimated live during the run (video sped up).</p></div>
 <div class="work-text">
 <h3>Good Graph</h3>
 <p class="work-meta">Manuscript in preparation</p>
