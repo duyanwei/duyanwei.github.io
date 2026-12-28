@@ -18,7 +18,7 @@ I work on localization that robots can rely on to finish their tasks, and I test
 
 </div>
 
-<p class="availability"><strong>Seeking Summer 2027 internships and full-time positions</strong> in 3D perception, real2sim2real, and SLAM. Graduating December 2027. <a href="mailto:{{ site.author.email }}">Get in touch</a></p>
+<p class="availability"><strong>Seeking Summer 2027 internships and full-time positions</strong> in 3D perception, real2sim2real, and SLAM. <a href="mailto:{{ site.author.email }}">Get in touch</a></p>
 
 # Selected Work
 
