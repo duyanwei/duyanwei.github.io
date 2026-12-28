@@ -12,9 +12,9 @@ redirect_from:
 
 <div class="intro" markdown="1">
 
-I work on **visual SLAM and 3D reconstruction** for robots and autonomous vehicles. I am a PhD candidate in Robotics at Georgia Tech. Before the PhD, I spent over six years in industry, building production C++ mapping and localization software for autonomous driving.
+I am a robotics researcher and engineer working on **visual SLAM and 3D reconstruction**. I spent over six years in industry, where I led a mapping and localization team building production C++ software for autonomous driving. I am now a PhD candidate in Robotics at Georgia Tech.
 
-My current focus is turning real environments into 3D scenes for simulation and evaluating SLAM by how reliably robots complete their tasks. My SLAM work targets the live pose, estimated for every camera frame as the robot moves, because that is the pose the robot acts on.
+I work on localization that robots can rely on to finish their tasks, and I test it on real robots. My SLAM work targets the live pose, estimated for every camera frame, because that is the pose the robot acts on. I also reconstruct real environments in 3D to support real2sim2real and world models for robots.
 
 </div>
 
@@ -36,7 +36,8 @@ My current focus is turning real environments into 3D scenes for simulation and 
 </div>
 
 <div class="work-item">
-<div class="work-media"><video src="images/work/good_weights.mp4" poster="images/work/good_weights.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Robot camera view with tracked features next to the visual map being built"></video></div>
+<div class="work-media"><video src="images/work/good_weights.mp4" poster="images/work/good_weights.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Robot camera view next to the estimated routes, the visual tracking quality, and the weight on wheel and IMU data. Vision-only tracking is lost at a blank wall, and Good Weights finishes the route"></video>
+<p class="work-caption">Facing a blank wall, vision-only SLAM loses tracking, while Good Weights finishes the route. Dashed line: ground truth. CID-SIMS dataset, sped up.</p></div>
 <div class="work-text">
 <h3>Good Weights</h3>
 <p class="work-meta"><span class="venue">ICRA 2026</span></p>
@@ -58,7 +59,7 @@ My current focus is turning real environments into 3D scenes for simulation and 
 
 <div class="work-item">
 <div class="work-media"><video src="images/work/good_graph.mp4" poster="images/work/good_graph.jpg" autoplay loop muted playsinline preload="metadata" aria-label="3D map of the corridors built from the estimated robot poses, with the robot camera view inset in the corner, ending with the full route"></video>
-<p class="work-caption">The 3D map is stitched from the poses estimated live during the run (video sped up).</p></div>
+<p class="work-caption">3D map stitched from the poses estimated live during the run (sped up).</p></div>
 <div class="work-text">
 <h3>Good Graph</h3>
 <p class="work-meta">Manuscript in preparation</p>

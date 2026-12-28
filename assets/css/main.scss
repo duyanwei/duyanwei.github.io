@@ -52,6 +52,7 @@ $side  : 10.5em; // shared left column of Experience, Publications, and Educatio
 /* Header and Navigation Bar */
 #site-nav {
   padding: 10px 8px;
+  font-size: .94rem;
   font-weight: 600;
 
   > button {
@@ -65,7 +66,7 @@ $side  : 10.5em; // shared left column of Experience, Publications, and Educatio
 }
 
 .intro {
-    font-size: 1.1em;
+    font-size: 1.05em;
     line-height: 1.6;
 
     strong {
@@ -119,17 +120,18 @@ $side  : 10.5em; // shared left column of Experience, Publications, and Educatio
     aspect-ratio: auto;
 }
 
-.work-caption {
+.page__content .work-caption {
     margin: .5em 0 0;
     color: $muted;
-    font-size: .85em;
+    font-size: .8em;
+    line-height: 1.45;
 }
 
 .work-text {
     h3 {
         margin: 0;
         color: $ink;
-        font-size: 1.25em;
+        font-size: 1.2em;
     }
 
     p {
@@ -139,7 +141,7 @@ $side  : 10.5em; // shared left column of Experience, Publications, and Educatio
     .work-meta {
         margin-top: .35em;
         color: $muted;
-        font-size: .9em;
+        font-size: .85em;
     }
 
     strong {
@@ -153,7 +155,7 @@ $side  : 10.5em; // shared left column of Experience, Publications, and Educatio
     border-radius: 4px;
     background: $navy;
     color: #fff;
-    font-size: .85rem;
+    font-size: .8rem;
     font-weight: 600;
     line-height: 1.5;
     white-space: nowrap;
@@ -177,6 +179,7 @@ $side  : 10.5em; // shared left column of Experience, Publications, and Educatio
 
     p {
         margin: .15em 0 0;
+        font-size: .94em;
     }
 
     strong {
@@ -188,6 +191,7 @@ $side  : 10.5em; // shared left column of Experience, Publications, and Educatio
 .pub-venue {
     margin-bottom: .2em;
     color: $muted;
+    font-size: .94em;
 }
 
 .pub-title {
@@ -214,7 +218,7 @@ $side  : 10.5em; // shared left column of Experience, Publications, and Educatio
     padding: 0;
     border: 0;
     color: $navy;
-    font-size: 1.6em;
+    font-size: 1.5em;
 
     &:after {
         content: '';
@@ -228,6 +232,12 @@ $side  : 10.5em; // shared left column of Experience, Publications, and Educatio
 
 .author__name {
     color: $ink;
+}
+
+.sidebar .author__bio,
+.sidebar .author__urls li,
+.sidebar .author__urls a {
+    font-size: .94rem;
 }
 
 .author__urls .fab,
