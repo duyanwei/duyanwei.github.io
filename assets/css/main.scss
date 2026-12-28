@@ -100,7 +100,7 @@ $side  : 10.5em; // shared left column of Experience, Publications, and Educatio
     }
 
     @include breakpoint($medium) {
-        grid-template-columns: 48% 1fr;
+        grid-template-columns: 40% 1fr;
         gap: 2em;
         align-items: start;
     }
