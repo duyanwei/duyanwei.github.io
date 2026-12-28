@@ -72,7 +72,7 @@ I work on localization that robots can rely on to finish their tasks, and I test
 <div class="work-media"><video src="images/work/vio.mp4" poster="images/work/vio.jpg" autoplay loop muted playsinline preload="metadata" aria-label="Highway camera view next to the estimated vehicle path and 3D points"></video></div>
 <div class="work-text">
 <h3>Monocular Visual-Inertial Odometry</h3>
-<p class="work-meta">HoloMatic, 2017 – 2021</p>
+<p class="work-meta">One of several projects at HoloMatic</p>
 <p>Real-time vehicle motion estimation for autonomous driving using one camera and an IMU, with wheel-speed and optional GPS factors in iSAM2. Camera–IMU extrinsics are calibrated continuously while driving.</p>
 </div>
 </div>
